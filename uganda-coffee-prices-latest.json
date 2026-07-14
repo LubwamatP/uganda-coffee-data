@@ -1,0 +1,66 @@
+{
+  "updated": "2026-07-14T04:00:44.236725+00:00",
+  "source": "Uganda Coffee Development Authority (UCDA)",
+  "prices": {
+    "Robusta Screen 18": {
+      "price": 191.07,
+      "currency": "USc/kg",
+      "grade_raw": "Screen 18"
+    },
+    "Robusta Screen 15": {
+      "price": 186.07,
+      "currency": "USc/kg",
+      "grade_raw": "Screen 15"
+    },
+    "Robusta Screen 12": {
+      "price": 183.07,
+      "currency": "USc/kg",
+      "grade_raw": "Screen 12"
+    },
+    "Arabica Bugisu AA": {
+      "price": 329.25,
+      "currency": "USc/kg",
+      "grade_raw": "Bugisu Aa"
+    },
+    "Arabica Bugisu A": {
+      "price": 328.25,
+      "currency": "USc/kg",
+      "grade_raw": "Bugisu A"
+    },
+    "Arabica Bugisu PB": {
+      "price": 328.25,
+      "currency": "USc/kg",
+      "grade_raw": "Bugisu Pb"
+    },
+    "Arabica Bugisu B": {
+      "price": 326.25,
+      "currency": "USc/kg",
+      "grade_raw": "Bugisu B"
+    },
+    "Arabica Wugar": {
+      "price": 327.25,
+      "currency": "USc/kg",
+      "grade_raw": "Wugar"
+    },
+    "Arabica Drugar": {
+      "price": 306.25,
+      "currency": "USc/kg",
+      "grade_raw": "Drugar"
+    },
+    "Farmgate Kiboko": {
+      "price": 5500.0,
+      "currency": "USc/kg",
+      "grade_raw": "Kiboko"
+    },
+    "Farmgate FAQ": {
+      "price": 12000.0,
+      "currency": "USc/kg",
+      "grade_raw": "Faq"
+    },
+    "Farmgate Arabica Parchment": {
+      "price": 15500.0,
+      "currency": "USc/kg",
+      "grade_raw": "Arabica Parchment"
+    }
+  }
+}

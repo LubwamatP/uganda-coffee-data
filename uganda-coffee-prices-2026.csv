@@ -1,0 +1,757 @@
+date,grade,type,price,currency
+2026-06-06,Robusta Screen 18,Robusta Auction,168.38,USc/kg
+2026-06-06,Robusta Screen 15,Robusta Auction,163.38,USc/kg
+2026-06-06,Robusta Screen 12,Robusta Auction,160.38,USc/kg
+2026-06-06,Arabica Bugisu AA,Arabica Auction,242.15,USc/kg
+2026-06-06,Arabica Bugisu A,Arabica Auction,241.15,USc/kg
+2026-06-06,Arabica Bugisu PB,Arabica Auction,241.15,USc/kg
+2026-06-06,Arabica Bugisu B,Arabica Auction,239.15,USc/kg
+2026-06-06,Arabica Wugar,Arabica Auction,240.15,USc/kg
+2026-06-06,Arabica Drugar,Arabica Auction,221.15,USc/kg
+2026-06-06,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-06,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-06,Farmgate Arabica Parchment,Farmgate,15000.0,UGX/kg
+2026-06-07,Robusta Screen 18,Robusta Auction,168.38,USc/kg
+2026-06-07,Robusta Screen 15,Robusta Auction,163.38,USc/kg
+2026-06-07,Robusta Screen 12,Robusta Auction,160.38,USc/kg
+2026-06-07,Arabica Bugisu AA,Arabica Auction,242.15,USc/kg
+2026-06-07,Arabica Bugisu A,Arabica Auction,241.15,USc/kg
+2026-06-07,Arabica Bugisu PB,Arabica Auction,241.15,USc/kg
+2026-06-07,Arabica Bugisu B,Arabica Auction,239.15,USc/kg
+2026-06-07,Arabica Wugar,Arabica Auction,240.15,USc/kg
+2026-06-07,Arabica Drugar,Arabica Auction,221.15,USc/kg
+2026-06-07,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-07,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-07,Farmgate Arabica Parchment,Farmgate,15000.0,UGX/kg
+2026-06-08,Robusta Screen 18,Robusta Auction,168.38,USc/kg
+2026-06-08,Robusta Screen 18,Robusta Auction,166.75,USc/kg
+2026-06-08,Robusta Screen 15,Robusta Auction,163.38,USc/kg
+2026-06-08,Robusta Screen 15,Robusta Auction,161.75,USc/kg
+2026-06-08,Robusta Screen 12,Robusta Auction,160.38,USc/kg
+2026-06-08,Robusta Screen 12,Robusta Auction,158.75,USc/kg
+2026-06-08,Arabica Bugisu AA,Arabica Auction,242.15,USc/kg
+2026-06-08,Arabica Bugisu AA,Arabica Auction,241.5,USc/kg
+2026-06-08,Arabica Bugisu A,Arabica Auction,241.15,USc/kg
+2026-06-08,Arabica Bugisu A,Arabica Auction,240.5,USc/kg
+2026-06-08,Arabica Bugisu PB,Arabica Auction,241.15,USc/kg
+2026-06-08,Arabica Bugisu PB,Arabica Auction,240.5,USc/kg
+2026-06-08,Arabica Bugisu B,Arabica Auction,239.15,USc/kg
+2026-06-08,Arabica Bugisu B,Arabica Auction,238.5,USc/kg
+2026-06-08,Arabica Wugar,Arabica Auction,240.15,USc/kg
+2026-06-08,Arabica Wugar,Arabica Auction,239.5,USc/kg
+2026-06-08,Arabica Drugar,Arabica Auction,221.15,USc/kg
+2026-06-08,Arabica Drugar,Arabica Auction,220.5,USc/kg
+2026-06-08,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-08,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-08,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-08,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-08,Farmgate Arabica Parchment,Farmgate,15000.0,UGX/kg
+2026-06-08,Farmgate Arabica Parchment,Farmgate,15000.0,UGX/kg
+2026-06-09,Robusta Screen 18,Robusta Auction,166.75,USc/kg
+2026-06-09,Robusta Screen 15,Robusta Auction,161.75,USc/kg
+2026-06-09,Robusta Screen 12,Robusta Auction,158.75,USc/kg
+2026-06-09,Arabica Bugisu AA,Arabica Auction,241.5,USc/kg
+2026-06-09,Arabica Bugisu A,Arabica Auction,240.5,USc/kg
+2026-06-09,Arabica Bugisu PB,Arabica Auction,240.5,USc/kg
+2026-06-09,Arabica Bugisu B,Arabica Auction,238.5,USc/kg
+2026-06-09,Arabica Wugar,Arabica Auction,239.5,USc/kg
+2026-06-09,Arabica Drugar,Arabica Auction,220.5,USc/kg
+2026-06-09,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-09,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-09,Farmgate Arabica Parchment,Farmgate,15000.0,UGX/kg
+2026-06-10,Robusta Screen 18,Robusta Auction,166.75,USc/kg
+2026-06-10,Robusta Screen 15,Robusta Auction,161.75,USc/kg
+2026-06-10,Robusta Screen 12,Robusta Auction,158.75,USc/kg
+2026-06-10,Arabica Bugisu AA,Arabica Auction,241.5,USc/kg
+2026-06-10,Arabica Bugisu A,Arabica Auction,240.5,USc/kg
+2026-06-10,Arabica Bugisu PB,Arabica Auction,240.5,USc/kg
+2026-06-10,Arabica Bugisu B,Arabica Auction,238.5,USc/kg
+2026-06-10,Arabica Wugar,Arabica Auction,239.5,USc/kg
+2026-06-10,Arabica Drugar,Arabica Auction,220.5,USc/kg
+2026-06-10,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-10,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-10,Farmgate Arabica Parchment,Farmgate,15000.0,UGX/kg
+2026-06-11,Robusta Screen 18,Robusta Auction,168.48,USc/kg
+2026-06-11,Robusta Screen 15,Robusta Auction,163.48,USc/kg
+2026-06-11,Robusta Screen 12,Robusta Auction,163.48,USc/kg
+2026-06-11,Arabica Bugisu AA,Arabica Auction,243.4,USc/kg
+2026-06-11,Arabica Bugisu A,Arabica Auction,242.4,USc/kg
+2026-06-11,Arabica Bugisu PB,Arabica Auction,242.4,USc/kg
+2026-06-11,Arabica Bugisu B,Arabica Auction,240.4,USc/kg
+2026-06-11,Arabica Wugar,Arabica Auction,241.4,USc/kg
+2026-06-11,Arabica Drugar,Arabica Auction,222.4,USc/kg
+2026-06-11,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-11,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-11,Farmgate Arabica Parchment,Farmgate,15000.0,UGX/kg
+2026-06-15,Robusta Screen 18,Robusta Auction,173.42,USc/kg
+2026-06-15,Robusta Screen 18,Robusta Auction,173.42,USc/kg
+2026-06-15,Robusta Screen 15,Robusta Auction,168.42,USc/kg
+2026-06-15,Robusta Screen 15,Robusta Auction,168.42,USc/kg
+2026-06-15,Robusta Screen 12,Robusta Auction,165.42,USc/kg
+2026-06-15,Robusta Screen 12,Robusta Auction,165.42,USc/kg
+2026-06-15,Arabica Bugisu AA,Arabica Auction,248.95,USc/kg
+2026-06-15,Arabica Bugisu AA,Arabica Auction,248.95,USc/kg
+2026-06-15,Arabica Bugisu A,Arabica Auction,247.95,USc/kg
+2026-06-15,Arabica Bugisu A,Arabica Auction,247.95,USc/kg
+2026-06-15,Arabica Bugisu PB,Arabica Auction,247.95,USc/kg
+2026-06-15,Arabica Bugisu PB,Arabica Auction,247.95,USc/kg
+2026-06-15,Arabica Bugisu B,Arabica Auction,245.95,USc/kg
+2026-06-15,Arabica Bugisu B,Arabica Auction,245.95,USc/kg
+2026-06-15,Arabica Wugar,Arabica Auction,246.95,USc/kg
+2026-06-15,Arabica Wugar,Arabica Auction,246.95,USc/kg
+2026-06-15,Arabica Drugar,Arabica Auction,227.95,USc/kg
+2026-06-15,Arabica Drugar,Arabica Auction,227.95,USc/kg
+2026-06-15,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-15,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-15,Farmgate FAQ,Farmgate,11500.0,UGX/kg
+2026-06-15,Farmgate FAQ,Farmgate,11500.0,UGX/kg
+2026-06-15,Farmgate Arabica Parchment,Farmgate,15000.0,UGX/kg
+2026-06-15,Farmgate Arabica Parchment,Farmgate,15000.0,UGX/kg
+2026-06-16,Robusta Screen 18,Robusta Auction,176.23,USc/kg
+2026-06-16,Robusta Screen 18,Robusta Auction,176.23,USc/kg
+2026-06-16,Robusta Screen 15,Robusta Auction,171.23,USc/kg
+2026-06-16,Robusta Screen 15,Robusta Auction,171.23,USc/kg
+2026-06-16,Robusta Screen 12,Robusta Auction,168.23,USc/kg
+2026-06-16,Robusta Screen 12,Robusta Auction,168.23,USc/kg
+2026-06-16,Arabica Bugisu AA,Arabica Auction,248.4,USc/kg
+2026-06-16,Arabica Bugisu AA,Arabica Auction,248.4,USc/kg
+2026-06-16,Arabica Bugisu A,Arabica Auction,247.4,USc/kg
+2026-06-16,Arabica Bugisu A,Arabica Auction,247.4,USc/kg
+2026-06-16,Arabica Bugisu PB,Arabica Auction,247.4,USc/kg
+2026-06-16,Arabica Bugisu PB,Arabica Auction,247.4,USc/kg
+2026-06-16,Arabica Bugisu B,Arabica Auction,245.4,USc/kg
+2026-06-16,Arabica Bugisu B,Arabica Auction,245.4,USc/kg
+2026-06-16,Arabica Wugar,Arabica Auction,246.4,USc/kg
+2026-06-16,Arabica Wugar,Arabica Auction,246.4,USc/kg
+2026-06-16,Arabica Drugar,Arabica Auction,227.4,USc/kg
+2026-06-16,Arabica Drugar,Arabica Auction,227.4,USc/kg
+2026-06-16,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-16,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-16,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-16,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-16,Farmgate Arabica Parchment,Farmgate,15000.0,UGX/kg
+2026-06-16,Farmgate Arabica Parchment,Farmgate,15000.0,UGX/kg
+2026-06-17,Robusta Screen 18,Robusta Auction,176.41,USc/kg
+2026-06-17,Robusta Screen 18,Robusta Auction,176.41,USc/kg
+2026-06-17,Robusta Screen 15,Robusta Auction,171.41,USc/kg
+2026-06-17,Robusta Screen 15,Robusta Auction,171.41,USc/kg
+2026-06-17,Robusta Screen 12,Robusta Auction,168.41,USc/kg
+2026-06-17,Robusta Screen 12,Robusta Auction,168.41,USc/kg
+2026-06-17,Arabica Bugisu AA,Arabica Auction,259.2,USc/kg
+2026-06-17,Arabica Bugisu AA,Arabica Auction,259.2,USc/kg
+2026-06-17,Arabica Bugisu A,Arabica Auction,258.2,USc/kg
+2026-06-17,Arabica Bugisu A,Arabica Auction,258.2,USc/kg
+2026-06-17,Arabica Bugisu PB,Arabica Auction,258.2,USc/kg
+2026-06-17,Arabica Bugisu PB,Arabica Auction,258.2,USc/kg
+2026-06-17,Arabica Bugisu B,Arabica Auction,256.2,USc/kg
+2026-06-17,Arabica Bugisu B,Arabica Auction,256.2,USc/kg
+2026-06-17,Arabica Wugar,Arabica Auction,257.2,USc/kg
+2026-06-17,Arabica Wugar,Arabica Auction,257.2,USc/kg
+2026-06-17,Arabica Drugar,Arabica Auction,238.2,USc/kg
+2026-06-17,Arabica Drugar,Arabica Auction,238.2,USc/kg
+2026-06-17,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-17,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-17,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-17,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-17,Farmgate Arabica Parchment,Farmgate,15000.0,UGX/kg
+2026-06-17,Farmgate Arabica Parchment,Farmgate,15000.0,UGX/kg
+2026-06-18,Robusta Screen 18,Robusta Auction,179.54,USc/kg
+2026-06-18,Robusta Screen 18,Robusta Auction,179.54,USc/kg
+2026-06-18,Robusta Screen 15,Robusta Auction,174.54,USc/kg
+2026-06-18,Robusta Screen 15,Robusta Auction,174.54,USc/kg
+2026-06-18,Robusta Screen 12,Robusta Auction,171.54,USc/kg
+2026-06-18,Robusta Screen 12,Robusta Auction,171.54,USc/kg
+2026-06-18,Arabica Bugisu AA,Arabica Auction,267.8,USc/kg
+2026-06-18,Arabica Bugisu AA,Arabica Auction,267.8,USc/kg
+2026-06-18,Arabica Bugisu A,Arabica Auction,266.8,USc/kg
+2026-06-18,Arabica Bugisu A,Arabica Auction,266.8,USc/kg
+2026-06-18,Arabica Bugisu PB,Arabica Auction,266.8,USc/kg
+2026-06-18,Arabica Bugisu PB,Arabica Auction,266.8,USc/kg
+2026-06-18,Arabica Bugisu B,Arabica Auction,264.8,USc/kg
+2026-06-18,Arabica Bugisu B,Arabica Auction,264.8,USc/kg
+2026-06-18,Arabica Wugar,Arabica Auction,265.8,USc/kg
+2026-06-18,Arabica Wugar,Arabica Auction,265.8,USc/kg
+2026-06-18,Arabica Drugar,Arabica Auction,246.8,USc/kg
+2026-06-18,Arabica Drugar,Arabica Auction,246.8,USc/kg
+2026-06-18,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-18,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-18,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-18,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-18,Farmgate Arabica Parchment,Farmgate,15000.0,UGX/kg
+2026-06-18,Farmgate Arabica Parchment,Farmgate,15000.0,UGX/kg
+2026-06-19,Robusta Screen 18,Robusta Auction,180.63,USc/kg
+2026-06-19,Robusta Screen 15,Robusta Auction,175.63,USc/kg
+2026-06-19,Robusta Screen 12,Robusta Auction,172.63,USc/kg
+2026-06-19,Arabica Bugisu AA,Arabica Auction,266.9,USc/kg
+2026-06-19,Arabica Bugisu A,Arabica Auction,265.9,USc/kg
+2026-06-19,Arabica Bugisu PB,Arabica Auction,265.9,USc/kg
+2026-06-19,Arabica Bugisu B,Arabica Auction,263.9,USc/kg
+2026-06-19,Arabica Wugar,Arabica Auction,264.9,USc/kg
+2026-06-19,Arabica Drugar,Arabica Auction,245.9,USc/kg
+2026-06-19,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-19,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-19,Farmgate Arabica Parchment,Farmgate,15000.0,UGX/kg
+2026-06-20,Robusta Screen 18,Robusta Auction,178.75,USc/kg
+2026-06-20,Robusta Screen 18,Robusta Auction,178.75,USc/kg
+2026-06-20,Robusta Screen 15,Robusta Auction,172.75,USc/kg
+2026-06-20,Robusta Screen 15,Robusta Auction,172.75,USc/kg
+2026-06-20,Robusta Screen 12,Robusta Auction,169.75,USc/kg
+2026-06-20,Robusta Screen 12,Robusta Auction,169.75,USc/kg
+2026-06-20,Arabica Bugisu AA,Arabica Auction,270.1,USc/kg
+2026-06-20,Arabica Bugisu AA,Arabica Auction,270.1,USc/kg
+2026-06-20,Arabica Bugisu A,Arabica Auction,269.1,USc/kg
+2026-06-20,Arabica Bugisu A,Arabica Auction,269.1,USc/kg
+2026-06-20,Arabica Bugisu PB,Arabica Auction,269.1,USc/kg
+2026-06-20,Arabica Bugisu PB,Arabica Auction,269.1,USc/kg
+2026-06-20,Arabica Bugisu B,Arabica Auction,267.1,USc/kg
+2026-06-20,Arabica Bugisu B,Arabica Auction,267.1,USc/kg
+2026-06-20,Arabica Wugar,Arabica Auction,268.1,USc/kg
+2026-06-20,Arabica Wugar,Arabica Auction,268.1,USc/kg
+2026-06-20,Arabica Drugar,Arabica Auction,249.1,USc/kg
+2026-06-20,Arabica Drugar,Arabica Auction,249.1,USc/kg
+2026-06-20,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-20,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-20,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-20,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-20,Farmgate Arabica Parchment,Farmgate,15000.0,UGX/kg
+2026-06-20,Farmgate Arabica Parchment,Farmgate,15000.0,UGX/kg
+2026-06-21,Robusta Screen 18,Robusta Auction,178.75,USc/kg
+2026-06-21,Robusta Screen 18,Robusta Auction,178.75,USc/kg
+2026-06-21,Robusta Screen 15,Robusta Auction,172.75,USc/kg
+2026-06-21,Robusta Screen 15,Robusta Auction,172.75,USc/kg
+2026-06-21,Robusta Screen 12,Robusta Auction,169.75,USc/kg
+2026-06-21,Robusta Screen 12,Robusta Auction,169.75,USc/kg
+2026-06-21,Arabica Bugisu AA,Arabica Auction,270.1,USc/kg
+2026-06-21,Arabica Bugisu AA,Arabica Auction,270.1,USc/kg
+2026-06-21,Arabica Bugisu A,Arabica Auction,269.1,USc/kg
+2026-06-21,Arabica Bugisu A,Arabica Auction,269.1,USc/kg
+2026-06-21,Arabica Bugisu PB,Arabica Auction,269.1,USc/kg
+2026-06-21,Arabica Bugisu PB,Arabica Auction,269.1,USc/kg
+2026-06-21,Arabica Bugisu B,Arabica Auction,267.1,USc/kg
+2026-06-21,Arabica Bugisu B,Arabica Auction,267.1,USc/kg
+2026-06-21,Arabica Wugar,Arabica Auction,268.1,USc/kg
+2026-06-21,Arabica Wugar,Arabica Auction,268.1,USc/kg
+2026-06-21,Arabica Drugar,Arabica Auction,249.1,USc/kg
+2026-06-21,Arabica Drugar,Arabica Auction,249.1,USc/kg
+2026-06-21,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-21,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-21,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-21,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-21,Farmgate Arabica Parchment,Farmgate,15000.0,UGX/kg
+2026-06-21,Farmgate Arabica Parchment,Farmgate,15000.0,UGX/kg
+2026-06-22,Robusta Screen 18,Robusta Auction,178.75,USc/kg
+2026-06-22,Robusta Screen 18,Robusta Auction,178.75,USc/kg
+2026-06-22,Robusta Screen 15,Robusta Auction,172.75,USc/kg
+2026-06-22,Robusta Screen 15,Robusta Auction,172.75,USc/kg
+2026-06-22,Robusta Screen 12,Robusta Auction,169.75,USc/kg
+2026-06-22,Robusta Screen 12,Robusta Auction,169.75,USc/kg
+2026-06-22,Arabica Bugisu AA,Arabica Auction,270.1,USc/kg
+2026-06-22,Arabica Bugisu AA,Arabica Auction,270.1,USc/kg
+2026-06-22,Arabica Bugisu A,Arabica Auction,269.1,USc/kg
+2026-06-22,Arabica Bugisu A,Arabica Auction,269.1,USc/kg
+2026-06-22,Arabica Bugisu PB,Arabica Auction,269.1,USc/kg
+2026-06-22,Arabica Bugisu PB,Arabica Auction,269.1,USc/kg
+2026-06-22,Arabica Bugisu B,Arabica Auction,267.1,USc/kg
+2026-06-22,Arabica Bugisu B,Arabica Auction,267.1,USc/kg
+2026-06-22,Arabica Wugar,Arabica Auction,268.1,USc/kg
+2026-06-22,Arabica Wugar,Arabica Auction,268.1,USc/kg
+2026-06-22,Arabica Drugar,Arabica Auction,249.1,USc/kg
+2026-06-22,Arabica Drugar,Arabica Auction,249.1,USc/kg
+2026-06-22,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-22,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-22,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-22,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-22,Farmgate Arabica Parchment,Farmgate,15000.0,UGX/kg
+2026-06-22,Farmgate Arabica Parchment,Farmgate,15000.0,UGX/kg
+2026-06-23,Robusta Screen 18,Robusta Auction,179.27,USc/kg
+2026-06-23,Robusta Screen 18,Robusta Auction,179.27,USc/kg
+2026-06-23,Robusta Screen 15,Robusta Auction,174.27,USc/kg
+2026-06-23,Robusta Screen 15,Robusta Auction,174.27,USc/kg
+2026-06-23,Robusta Screen 12,Robusta Auction,171.27,USc/kg
+2026-06-23,Robusta Screen 12,Robusta Auction,171.27,USc/kg
+2026-06-23,Arabica Bugisu AA,Arabica Auction,261.8,USc/kg
+2026-06-23,Arabica Bugisu AA,Arabica Auction,261.8,USc/kg
+2026-06-23,Arabica Bugisu A,Arabica Auction,260.8,USc/kg
+2026-06-23,Arabica Bugisu A,Arabica Auction,260.8,USc/kg
+2026-06-23,Arabica Bugisu PB,Arabica Auction,260.8,USc/kg
+2026-06-23,Arabica Bugisu PB,Arabica Auction,260.8,USc/kg
+2026-06-23,Arabica Bugisu B,Arabica Auction,258.8,USc/kg
+2026-06-23,Arabica Bugisu B,Arabica Auction,258.8,USc/kg
+2026-06-23,Arabica Wugar,Arabica Auction,259.8,USc/kg
+2026-06-23,Arabica Wugar,Arabica Auction,259.8,USc/kg
+2026-06-23,Arabica Drugar,Arabica Auction,240.8,USc/kg
+2026-06-23,Arabica Drugar,Arabica Auction,240.8,USc/kg
+2026-06-23,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-23,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-23,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-23,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-23,Farmgate Arabica Parchment,Farmgate,14500.0,UGX/kg
+2026-06-23,Farmgate Arabica Parchment,Farmgate,14500.0,UGX/kg
+2026-06-24,Robusta Screen 18,Robusta Auction,177.0,USc/kg
+2026-06-24,Robusta Screen 18,Robusta Auction,177.0,USc/kg
+2026-06-24,Robusta Screen 15,Robusta Auction,172.0,USc/kg
+2026-06-24,Robusta Screen 15,Robusta Auction,172.0,USc/kg
+2026-06-24,Robusta Screen 12,Robusta Auction,169.0,USc/kg
+2026-06-24,Robusta Screen 12,Robusta Auction,169.0,USc/kg
+2026-06-24,Arabica Bugisu AA,Arabica Auction,261.0,USc/kg
+2026-06-24,Arabica Bugisu AA,Arabica Auction,261.0,USc/kg
+2026-06-24,Arabica Bugisu A,Arabica Auction,260.0,USc/kg
+2026-06-24,Arabica Bugisu A,Arabica Auction,260.0,USc/kg
+2026-06-24,Arabica Bugisu PB,Arabica Auction,260.0,USc/kg
+2026-06-24,Arabica Bugisu PB,Arabica Auction,260.0,USc/kg
+2026-06-24,Arabica Bugisu B,Arabica Auction,258.0,USc/kg
+2026-06-24,Arabica Bugisu B,Arabica Auction,258.0,USc/kg
+2026-06-24,Arabica Wugar,Arabica Auction,259.0,USc/kg
+2026-06-24,Arabica Wugar,Arabica Auction,259.0,USc/kg
+2026-06-24,Arabica Drugar,Arabica Auction,240.0,USc/kg
+2026-06-24,Arabica Drugar,Arabica Auction,240.0,USc/kg
+2026-06-24,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-24,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-24,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-24,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-24,Farmgate Arabica Parchment,Farmgate,14500.0,UGX/kg
+2026-06-24,Farmgate Arabica Parchment,Farmgate,14500.0,UGX/kg
+2026-06-25,Robusta Screen 18,Robusta Auction,177.63,USc/kg
+2026-06-25,Robusta Screen 18,Robusta Auction,177.63,USc/kg
+2026-06-25,Robusta Screen 15,Robusta Auction,172.63,USc/kg
+2026-06-25,Robusta Screen 15,Robusta Auction,172.63,USc/kg
+2026-06-25,Robusta Screen 12,Robusta Auction,169.63,USc/kg
+2026-06-25,Robusta Screen 12,Robusta Auction,169.63,USc/kg
+2026-06-25,Arabica Bugisu AA,Arabica Auction,270.95,USc/kg
+2026-06-25,Arabica Bugisu AA,Arabica Auction,270.95,USc/kg
+2026-06-25,Arabica Bugisu A,Arabica Auction,269.95,USc/kg
+2026-06-25,Arabica Bugisu A,Arabica Auction,269.95,USc/kg
+2026-06-25,Arabica Bugisu PB,Arabica Auction,269.95,USc/kg
+2026-06-25,Arabica Bugisu PB,Arabica Auction,269.95,USc/kg
+2026-06-25,Arabica Bugisu B,Arabica Auction,267.95,USc/kg
+2026-06-25,Arabica Bugisu B,Arabica Auction,267.95,USc/kg
+2026-06-25,Arabica Wugar,Arabica Auction,268.95,USc/kg
+2026-06-25,Arabica Wugar,Arabica Auction,268.95,USc/kg
+2026-06-25,Arabica Drugar,Arabica Auction,249.95,USc/kg
+2026-06-25,Arabica Drugar,Arabica Auction,249.95,USc/kg
+2026-06-25,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-25,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-25,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-25,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-25,Farmgate Arabica Parchment,Farmgate,14500.0,UGX/kg
+2026-06-25,Farmgate Arabica Parchment,Farmgate,14500.0,UGX/kg
+2026-06-26,Robusta Screen 18,Robusta Auction,179.86,USc/kg
+2026-06-26,Robusta Screen 18,Robusta Auction,179.86,USc/kg
+2026-06-26,Robusta Screen 15,Robusta Auction,174.86,USc/kg
+2026-06-26,Robusta Screen 15,Robusta Auction,174.86,USc/kg
+2026-06-26,Robusta Screen 12,Robusta Auction,171.86,USc/kg
+2026-06-26,Robusta Screen 12,Robusta Auction,171.86,USc/kg
+2026-06-26,Arabica Bugisu AA,Arabica Auction,272.2,USc/kg
+2026-06-26,Arabica Bugisu AA,Arabica Auction,272.2,USc/kg
+2026-06-26,Arabica Bugisu A,Arabica Auction,271.2,USc/kg
+2026-06-26,Arabica Bugisu A,Arabica Auction,271.2,USc/kg
+2026-06-26,Arabica Bugisu PB,Arabica Auction,271.2,USc/kg
+2026-06-26,Arabica Bugisu PB,Arabica Auction,271.2,USc/kg
+2026-06-26,Arabica Bugisu B,Arabica Auction,269.2,USc/kg
+2026-06-26,Arabica Bugisu B,Arabica Auction,269.2,USc/kg
+2026-06-26,Arabica Wugar,Arabica Auction,270.2,USc/kg
+2026-06-26,Arabica Wugar,Arabica Auction,270.2,USc/kg
+2026-06-26,Arabica Drugar,Arabica Auction,251.2,USc/kg
+2026-06-26,Arabica Drugar,Arabica Auction,251.2,USc/kg
+2026-06-26,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-26,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-26,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-26,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-26,Farmgate Arabica Parchment,Farmgate,14500.0,UGX/kg
+2026-06-26,Farmgate Arabica Parchment,Farmgate,14500.0,UGX/kg
+2026-06-27,Robusta Screen 18,Robusta Auction,182.44,USc/kg
+2026-06-27,Robusta Screen 18,Robusta Auction,182.44,USc/kg
+2026-06-27,Robusta Screen 15,Robusta Auction,177.44,USc/kg
+2026-06-27,Robusta Screen 15,Robusta Auction,177.44,USc/kg
+2026-06-27,Robusta Screen 12,Robusta Auction,174.44,USc/kg
+2026-06-27,Robusta Screen 12,Robusta Auction,174.44,USc/kg
+2026-06-27,Arabica Bugisu AA,Arabica Auction,271.4,USc/kg
+2026-06-27,Arabica Bugisu AA,Arabica Auction,271.4,USc/kg
+2026-06-27,Arabica Bugisu A,Arabica Auction,270.4,USc/kg
+2026-06-27,Arabica Bugisu A,Arabica Auction,270.4,USc/kg
+2026-06-27,Arabica Bugisu PB,Arabica Auction,270.4,USc/kg
+2026-06-27,Arabica Bugisu PB,Arabica Auction,270.4,USc/kg
+2026-06-27,Arabica Bugisu B,Arabica Auction,268.4,USc/kg
+2026-06-27,Arabica Bugisu B,Arabica Auction,268.4,USc/kg
+2026-06-27,Arabica Wugar,Arabica Auction,269.4,USc/kg
+2026-06-27,Arabica Wugar,Arabica Auction,269.4,USc/kg
+2026-06-27,Arabica Drugar,Arabica Auction,250.4,USc/kg
+2026-06-27,Arabica Drugar,Arabica Auction,250.4,USc/kg
+2026-06-27,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-27,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-27,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-27,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-27,Farmgate Arabica Parchment,Farmgate,14500.0,UGX/kg
+2026-06-27,Farmgate Arabica Parchment,Farmgate,14500.0,UGX/kg
+2026-06-28,Robusta Screen 18,Robusta Auction,182.44,USc/kg
+2026-06-28,Robusta Screen 18,Robusta Auction,182.44,USc/kg
+2026-06-28,Robusta Screen 15,Robusta Auction,177.44,USc/kg
+2026-06-28,Robusta Screen 15,Robusta Auction,177.44,USc/kg
+2026-06-28,Robusta Screen 12,Robusta Auction,174.44,USc/kg
+2026-06-28,Robusta Screen 12,Robusta Auction,174.44,USc/kg
+2026-06-28,Arabica Bugisu AA,Arabica Auction,271.4,USc/kg
+2026-06-28,Arabica Bugisu AA,Arabica Auction,271.4,USc/kg
+2026-06-28,Arabica Bugisu A,Arabica Auction,270.4,USc/kg
+2026-06-28,Arabica Bugisu A,Arabica Auction,270.4,USc/kg
+2026-06-28,Arabica Bugisu PB,Arabica Auction,270.4,USc/kg
+2026-06-28,Arabica Bugisu PB,Arabica Auction,270.4,USc/kg
+2026-06-28,Arabica Bugisu B,Arabica Auction,268.4,USc/kg
+2026-06-28,Arabica Bugisu B,Arabica Auction,268.4,USc/kg
+2026-06-28,Arabica Wugar,Arabica Auction,269.4,USc/kg
+2026-06-28,Arabica Wugar,Arabica Auction,269.4,USc/kg
+2026-06-28,Arabica Drugar,Arabica Auction,250.4,USc/kg
+2026-06-28,Arabica Drugar,Arabica Auction,250.4,USc/kg
+2026-06-28,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-28,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-28,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-28,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-28,Farmgate Arabica Parchment,Farmgate,14500.0,UGX/kg
+2026-06-28,Farmgate Arabica Parchment,Farmgate,14500.0,UGX/kg
+2026-06-29,Robusta Screen 18,Robusta Auction,182.44,USc/kg
+2026-06-29,Robusta Screen 18,Robusta Auction,182.44,USc/kg
+2026-06-29,Robusta Screen 15,Robusta Auction,177.44,USc/kg
+2026-06-29,Robusta Screen 15,Robusta Auction,177.44,USc/kg
+2026-06-29,Robusta Screen 12,Robusta Auction,174.44,USc/kg
+2026-06-29,Robusta Screen 12,Robusta Auction,174.44,USc/kg
+2026-06-29,Arabica Bugisu AA,Arabica Auction,271.4,USc/kg
+2026-06-29,Arabica Bugisu AA,Arabica Auction,271.4,USc/kg
+2026-06-29,Arabica Bugisu A,Arabica Auction,270.4,USc/kg
+2026-06-29,Arabica Bugisu A,Arabica Auction,270.4,USc/kg
+2026-06-29,Arabica Bugisu PB,Arabica Auction,270.4,USc/kg
+2026-06-29,Arabica Bugisu PB,Arabica Auction,270.4,USc/kg
+2026-06-29,Arabica Bugisu B,Arabica Auction,268.4,USc/kg
+2026-06-29,Arabica Bugisu B,Arabica Auction,268.4,USc/kg
+2026-06-29,Arabica Wugar,Arabica Auction,269.4,USc/kg
+2026-06-29,Arabica Wugar,Arabica Auction,269.4,USc/kg
+2026-06-29,Arabica Drugar,Arabica Auction,250.4,USc/kg
+2026-06-29,Arabica Drugar,Arabica Auction,250.4,USc/kg
+2026-06-29,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-29,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-06-29,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-29,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-06-29,Farmgate Arabica Parchment,Farmgate,14500.0,UGX/kg
+2026-06-29,Farmgate Arabica Parchment,Farmgate,14500.0,UGX/kg
+2026-07-01,Robusta Screen 18,Robusta Auction,178.0,USc/kg
+2026-07-01,Robusta Screen 15,Robusta Auction,173.0,USc/kg
+2026-07-01,Robusta Screen 12,Robusta Auction,170.0,USc/kg
+2026-07-01,Arabica Bugisu AA,Arabica Auction,272.8,USc/kg
+2026-07-01,Arabica Bugisu A,Arabica Auction,271.8,USc/kg
+2026-07-01,Arabica Bugisu PB,Arabica Auction,271.8,USc/kg
+2026-07-01,Arabica Bugisu B,Arabica Auction,269.8,USc/kg
+2026-07-01,Arabica Wugar,Arabica Auction,270.8,USc/kg
+2026-07-01,Arabica Drugar,Arabica Auction,251.5,USc/kg
+2026-07-01,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-07-01,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-07-01,Farmgate Arabica Parchment,Farmgate,15000.0,UGX/kg
+2026-07-02,Robusta Screen 18,Robusta Auction,182.27,USc/kg
+2026-07-02,Robusta Screen 18,Robusta Auction,182.27,USc/kg
+2026-07-02,Robusta Screen 15,Robusta Auction,177.27,USc/kg
+2026-07-02,Robusta Screen 15,Robusta Auction,177.27,USc/kg
+2026-07-02,Robusta Screen 12,Robusta Auction,174.27,USc/kg
+2026-07-02,Robusta Screen 12,Robusta Auction,174.27,USc/kg
+2026-07-02,Arabica Bugisu AA,Arabica Auction,291.45,USc/kg
+2026-07-02,Arabica Bugisu AA,Arabica Auction,291.45,USc/kg
+2026-07-02,Arabica Bugisu A,Arabica Auction,290.45,USc/kg
+2026-07-02,Arabica Bugisu A,Arabica Auction,290.45,USc/kg
+2026-07-02,Arabica Bugisu PB,Arabica Auction,290.45,USc/kg
+2026-07-02,Arabica Bugisu PB,Arabica Auction,290.45,USc/kg
+2026-07-02,Arabica Bugisu B,Arabica Auction,288.45,USc/kg
+2026-07-02,Arabica Bugisu B,Arabica Auction,288.45,USc/kg
+2026-07-02,Arabica Wugar,Arabica Auction,289.45,USc/kg
+2026-07-02,Arabica Wugar,Arabica Auction,289.45,USc/kg
+2026-07-02,Arabica Drugar,Arabica Auction,270.45,USc/kg
+2026-07-02,Arabica Drugar,Arabica Auction,270.45,USc/kg
+2026-07-02,Farmgate Kiboko,Farmgate,5500.0,UGX/kg
+2026-07-02,Farmgate Kiboko,Farmgate,5500.0,UGX/kg
+2026-07-02,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-07-02,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-07-02,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-02,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-03,Robusta Screen 18,Robusta Auction,182.27,USc/kg
+2026-07-03,Robusta Screen 18,Robusta Auction,182.27,USc/kg
+2026-07-03,Robusta Screen 15,Robusta Auction,177.27,USc/kg
+2026-07-03,Robusta Screen 15,Robusta Auction,177.27,USc/kg
+2026-07-03,Robusta Screen 12,Robusta Auction,174.27,USc/kg
+2026-07-03,Robusta Screen 12,Robusta Auction,174.27,USc/kg
+2026-07-03,Arabica Bugisu AA,Arabica Auction,291.45,USc/kg
+2026-07-03,Arabica Bugisu AA,Arabica Auction,291.45,USc/kg
+2026-07-03,Arabica Bugisu A,Arabica Auction,290.45,USc/kg
+2026-07-03,Arabica Bugisu A,Arabica Auction,290.45,USc/kg
+2026-07-03,Arabica Bugisu PB,Arabica Auction,290.45,USc/kg
+2026-07-03,Arabica Bugisu PB,Arabica Auction,290.45,USc/kg
+2026-07-03,Arabica Bugisu B,Arabica Auction,288.45,USc/kg
+2026-07-03,Arabica Bugisu B,Arabica Auction,288.45,USc/kg
+2026-07-03,Arabica Wugar,Arabica Auction,289.45,USc/kg
+2026-07-03,Arabica Wugar,Arabica Auction,289.45,USc/kg
+2026-07-03,Arabica Drugar,Arabica Auction,270.45,USc/kg
+2026-07-03,Arabica Drugar,Arabica Auction,270.45,USc/kg
+2026-07-03,Farmgate Kiboko,Farmgate,5500.0,UGX/kg
+2026-07-03,Farmgate Kiboko,Farmgate,5500.0,UGX/kg
+2026-07-03,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-07-03,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-07-03,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-03,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-04,Robusta Screen 18,Robusta Auction,187.94,USc/kg
+2026-07-04,Robusta Screen 18,Robusta Auction,187.94,USc/kg
+2026-07-04,Robusta Screen 15,Robusta Auction,186.94,USc/kg
+2026-07-04,Robusta Screen 15,Robusta Auction,186.94,USc/kg
+2026-07-04,Robusta Screen 12,Robusta Auction,186.94,USc/kg
+2026-07-04,Robusta Screen 12,Robusta Auction,186.94,USc/kg
+2026-07-04,Arabica Bugisu AA,Arabica Auction,295.2,USc/kg
+2026-07-04,Arabica Bugisu AA,Arabica Auction,295.2,USc/kg
+2026-07-04,Arabica Bugisu A,Arabica Auction,294.2,USc/kg
+2026-07-04,Arabica Bugisu A,Arabica Auction,294.2,USc/kg
+2026-07-04,Arabica Bugisu PB,Arabica Auction,294.2,USc/kg
+2026-07-04,Arabica Bugisu PB,Arabica Auction,294.2,USc/kg
+2026-07-04,Arabica Bugisu B,Arabica Auction,292.2,USc/kg
+2026-07-04,Arabica Bugisu B,Arabica Auction,292.2,USc/kg
+2026-07-04,Arabica Wugar,Arabica Auction,293.2,USc/kg
+2026-07-04,Arabica Wugar,Arabica Auction,293.2,USc/kg
+2026-07-04,Arabica Drugar,Arabica Auction,274.2,USc/kg
+2026-07-04,Arabica Drugar,Arabica Auction,274.2,USc/kg
+2026-07-04,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-07-04,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-07-04,Farmgate FAQ,Farmgate,11500.0,UGX/kg
+2026-07-04,Farmgate FAQ,Farmgate,11500.0,UGX/kg
+2026-07-04,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-04,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-05,Robusta Screen 18,Robusta Auction,187.94,USc/kg
+2026-07-05,Robusta Screen 18,Robusta Auction,187.94,USc/kg
+2026-07-05,Robusta Screen 15,Robusta Auction,186.94,USc/kg
+2026-07-05,Robusta Screen 15,Robusta Auction,186.94,USc/kg
+2026-07-05,Robusta Screen 12,Robusta Auction,186.94,USc/kg
+2026-07-05,Robusta Screen 12,Robusta Auction,186.94,USc/kg
+2026-07-05,Arabica Bugisu AA,Arabica Auction,295.2,USc/kg
+2026-07-05,Arabica Bugisu AA,Arabica Auction,295.2,USc/kg
+2026-07-05,Arabica Bugisu A,Arabica Auction,294.2,USc/kg
+2026-07-05,Arabica Bugisu A,Arabica Auction,294.2,USc/kg
+2026-07-05,Arabica Bugisu PB,Arabica Auction,294.2,USc/kg
+2026-07-05,Arabica Bugisu PB,Arabica Auction,294.2,USc/kg
+2026-07-05,Arabica Bugisu B,Arabica Auction,292.2,USc/kg
+2026-07-05,Arabica Bugisu B,Arabica Auction,292.2,USc/kg
+2026-07-05,Arabica Wugar,Arabica Auction,293.2,USc/kg
+2026-07-05,Arabica Wugar,Arabica Auction,293.2,USc/kg
+2026-07-05,Arabica Drugar,Arabica Auction,274.2,USc/kg
+2026-07-05,Arabica Drugar,Arabica Auction,274.2,USc/kg
+2026-07-05,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-07-05,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-07-05,Farmgate FAQ,Farmgate,11500.0,UGX/kg
+2026-07-05,Farmgate FAQ,Farmgate,11500.0,UGX/kg
+2026-07-05,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-05,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-06,Robusta Screen 18,Robusta Auction,187.94,USc/kg
+2026-07-06,Robusta Screen 18,Robusta Auction,187.94,USc/kg
+2026-07-06,Robusta Screen 15,Robusta Auction,186.94,USc/kg
+2026-07-06,Robusta Screen 15,Robusta Auction,186.94,USc/kg
+2026-07-06,Robusta Screen 12,Robusta Auction,186.94,USc/kg
+2026-07-06,Robusta Screen 12,Robusta Auction,186.94,USc/kg
+2026-07-06,Arabica Bugisu AA,Arabica Auction,295.2,USc/kg
+2026-07-06,Arabica Bugisu AA,Arabica Auction,295.2,USc/kg
+2026-07-06,Arabica Bugisu A,Arabica Auction,294.2,USc/kg
+2026-07-06,Arabica Bugisu A,Arabica Auction,294.2,USc/kg
+2026-07-06,Arabica Bugisu PB,Arabica Auction,294.2,USc/kg
+2026-07-06,Arabica Bugisu PB,Arabica Auction,294.2,USc/kg
+2026-07-06,Arabica Bugisu B,Arabica Auction,292.2,USc/kg
+2026-07-06,Arabica Bugisu B,Arabica Auction,292.2,USc/kg
+2026-07-06,Arabica Wugar,Arabica Auction,293.2,USc/kg
+2026-07-06,Arabica Wugar,Arabica Auction,293.2,USc/kg
+2026-07-06,Arabica Drugar,Arabica Auction,274.2,USc/kg
+2026-07-06,Arabica Drugar,Arabica Auction,274.2,USc/kg
+2026-07-06,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-07-06,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-07-06,Farmgate FAQ,Farmgate,11500.0,UGX/kg
+2026-07-06,Farmgate FAQ,Farmgate,11500.0,UGX/kg
+2026-07-06,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-06,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-07,Robusta Screen 18,Robusta Auction,184.89,USc/kg
+2026-07-07,Robusta Screen 18,Robusta Auction,184.89,USc/kg
+2026-07-07,Robusta Screen 15,Robusta Auction,179.89,USc/kg
+2026-07-07,Robusta Screen 15,Robusta Auction,179.89,USc/kg
+2026-07-07,Robusta Screen 12,Robusta Auction,176.89,USc/kg
+2026-07-07,Robusta Screen 12,Robusta Auction,176.89,USc/kg
+2026-07-07,Arabica Bugisu AA,Arabica Auction,296.2,USc/kg
+2026-07-07,Arabica Bugisu AA,Arabica Auction,296.2,USc/kg
+2026-07-07,Arabica Bugisu A,Arabica Auction,295.2,USc/kg
+2026-07-07,Arabica Bugisu A,Arabica Auction,295.2,USc/kg
+2026-07-07,Arabica Bugisu PB,Arabica Auction,295.2,USc/kg
+2026-07-07,Arabica Bugisu PB,Arabica Auction,295.2,USc/kg
+2026-07-07,Arabica Bugisu B,Arabica Auction,293.2,USc/kg
+2026-07-07,Arabica Bugisu B,Arabica Auction,293.2,USc/kg
+2026-07-07,Arabica Wugar,Arabica Auction,294.2,USc/kg
+2026-07-07,Arabica Wugar,Arabica Auction,294.2,USc/kg
+2026-07-07,Arabica Drugar,Arabica Auction,275.2,USc/kg
+2026-07-07,Arabica Drugar,Arabica Auction,275.2,USc/kg
+2026-07-07,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-07-07,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-07-07,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-07-07,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-07-07,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-07,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-08,Robusta Screen 18,Robusta Auction,199.77,USc/kg
+2026-07-08,Robusta Screen 18,Robusta Auction,199.77,USc/kg
+2026-07-08,Robusta Screen 15,Robusta Auction,194.77,USc/kg
+2026-07-08,Robusta Screen 15,Robusta Auction,194.77,USc/kg
+2026-07-08,Robusta Screen 12,Robusta Auction,191.77,USc/kg
+2026-07-08,Robusta Screen 12,Robusta Auction,191.77,USc/kg
+2026-07-08,Arabica Bugisu AA,Arabica Auction,344.95,USc/kg
+2026-07-08,Arabica Bugisu AA,Arabica Auction,344.95,USc/kg
+2026-07-08,Arabica Bugisu A,Arabica Auction,343.95,USc/kg
+2026-07-08,Arabica Bugisu A,Arabica Auction,343.95,USc/kg
+2026-07-08,Arabica Bugisu PB,Arabica Auction,343.95,USc/kg
+2026-07-08,Arabica Bugisu PB,Arabica Auction,343.95,USc/kg
+2026-07-08,Arabica Bugisu B,Arabica Auction,341.95,USc/kg
+2026-07-08,Arabica Bugisu B,Arabica Auction,341.95,USc/kg
+2026-07-08,Arabica Wugar,Arabica Auction,342.95,USc/kg
+2026-07-08,Arabica Wugar,Arabica Auction,342.95,USc/kg
+2026-07-08,Arabica Drugar,Arabica Auction,323.95,USc/kg
+2026-07-08,Arabica Drugar,Arabica Auction,323.95,USc/kg
+2026-07-08,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-07-08,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-07-08,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-07-08,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-07-08,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-08,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-09,Robusta Screen 18,Robusta Auction,201.97,USc/kg
+2026-07-09,Robusta Screen 18,Robusta Auction,201.97,USc/kg
+2026-07-09,Robusta Screen 15,Robusta Auction,186.97,USc/kg
+2026-07-09,Robusta Screen 15,Robusta Auction,186.97,USc/kg
+2026-07-09,Robusta Screen 12,Robusta Auction,183.97,USc/kg
+2026-07-09,Robusta Screen 12,Robusta Auction,183.97,USc/kg
+2026-07-09,Arabica Bugisu AA,Arabica Auction,312.6,USc/kg
+2026-07-09,Arabica Bugisu AA,Arabica Auction,312.6,USc/kg
+2026-07-09,Arabica Bugisu A,Arabica Auction,311.6,USc/kg
+2026-07-09,Arabica Bugisu A,Arabica Auction,311.6,USc/kg
+2026-07-09,Arabica Bugisu PB,Arabica Auction,311.6,USc/kg
+2026-07-09,Arabica Bugisu PB,Arabica Auction,311.6,USc/kg
+2026-07-09,Arabica Bugisu B,Arabica Auction,309.6,USc/kg
+2026-07-09,Arabica Bugisu B,Arabica Auction,309.6,USc/kg
+2026-07-09,Arabica Wugar,Arabica Auction,310.6,USc/kg
+2026-07-09,Arabica Wugar,Arabica Auction,310.6,USc/kg
+2026-07-09,Arabica Drugar,Arabica Auction,291.6,USc/kg
+2026-07-09,Arabica Drugar,Arabica Auction,291.6,USc/kg
+2026-07-09,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-07-09,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-07-09,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-07-09,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-07-09,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-09,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-10,Robusta Screen 18,Robusta Auction,201.97,USc/kg
+2026-07-10,Robusta Screen 18,Robusta Auction,201.97,USc/kg
+2026-07-10,Robusta Screen 15,Robusta Auction,186.97,USc/kg
+2026-07-10,Robusta Screen 15,Robusta Auction,186.97,USc/kg
+2026-07-10,Robusta Screen 12,Robusta Auction,183.97,USc/kg
+2026-07-10,Robusta Screen 12,Robusta Auction,183.97,USc/kg
+2026-07-10,Arabica Bugisu AA,Arabica Auction,312.6,USc/kg
+2026-07-10,Arabica Bugisu AA,Arabica Auction,312.6,USc/kg
+2026-07-10,Arabica Bugisu A,Arabica Auction,311.6,USc/kg
+2026-07-10,Arabica Bugisu A,Arabica Auction,311.6,USc/kg
+2026-07-10,Arabica Bugisu PB,Arabica Auction,311.6,USc/kg
+2026-07-10,Arabica Bugisu PB,Arabica Auction,311.6,USc/kg
+2026-07-10,Arabica Bugisu B,Arabica Auction,309.6,USc/kg
+2026-07-10,Arabica Bugisu B,Arabica Auction,309.6,USc/kg
+2026-07-10,Arabica Wugar,Arabica Auction,310.6,USc/kg
+2026-07-10,Arabica Wugar,Arabica Auction,310.6,USc/kg
+2026-07-10,Arabica Drugar,Arabica Auction,291.6,USc/kg
+2026-07-10,Arabica Drugar,Arabica Auction,291.6,USc/kg
+2026-07-10,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-07-10,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-07-10,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-07-10,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-07-10,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-10,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-11,Robusta Screen 18,Robusta Auction,199.73,USc/kg
+2026-07-11,Robusta Screen 18,Robusta Auction,199.73,USc/kg
+2026-07-11,Robusta Screen 15,Robusta Auction,194.73,USc/kg
+2026-07-11,Robusta Screen 15,Robusta Auction,194.73,USc/kg
+2026-07-11,Robusta Screen 12,Robusta Auction,191.73,USc/kg
+2026-07-11,Robusta Screen 12,Robusta Auction,191.73,USc/kg
+2026-07-11,Arabica Bugisu AA,Arabica Auction,342.9,USc/kg
+2026-07-11,Arabica Bugisu AA,Arabica Auction,342.9,USc/kg
+2026-07-11,Arabica Bugisu A,Arabica Auction,341.9,USc/kg
+2026-07-11,Arabica Bugisu A,Arabica Auction,341.9,USc/kg
+2026-07-11,Arabica Bugisu PB,Arabica Auction,341.9,USc/kg
+2026-07-11,Arabica Bugisu PB,Arabica Auction,341.9,USc/kg
+2026-07-11,Arabica Bugisu B,Arabica Auction,339.9,USc/kg
+2026-07-11,Arabica Bugisu B,Arabica Auction,339.9,USc/kg
+2026-07-11,Arabica Wugar,Arabica Auction,340.9,USc/kg
+2026-07-11,Arabica Wugar,Arabica Auction,340.9,USc/kg
+2026-07-11,Arabica Drugar,Arabica Auction,321.9,USc/kg
+2026-07-11,Arabica Drugar,Arabica Auction,321.9,USc/kg
+2026-07-11,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-07-11,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-07-11,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-07-11,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-07-11,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-11,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-12,Robusta Screen 18,Robusta Auction,199.73,USc/kg
+2026-07-12,Robusta Screen 18,Robusta Auction,199.73,USc/kg
+2026-07-12,Robusta Screen 15,Robusta Auction,194.73,USc/kg
+2026-07-12,Robusta Screen 15,Robusta Auction,194.73,USc/kg
+2026-07-12,Robusta Screen 12,Robusta Auction,191.73,USc/kg
+2026-07-12,Robusta Screen 12,Robusta Auction,191.73,USc/kg
+2026-07-12,Arabica Bugisu AA,Arabica Auction,342.9,USc/kg
+2026-07-12,Arabica Bugisu AA,Arabica Auction,342.9,USc/kg
+2026-07-12,Arabica Bugisu A,Arabica Auction,341.9,USc/kg
+2026-07-12,Arabica Bugisu A,Arabica Auction,341.9,USc/kg
+2026-07-12,Arabica Bugisu PB,Arabica Auction,341.9,USc/kg
+2026-07-12,Arabica Bugisu PB,Arabica Auction,341.9,USc/kg
+2026-07-12,Arabica Bugisu B,Arabica Auction,339.9,USc/kg
+2026-07-12,Arabica Bugisu B,Arabica Auction,339.9,USc/kg
+2026-07-12,Arabica Wugar,Arabica Auction,340.9,USc/kg
+2026-07-12,Arabica Wugar,Arabica Auction,340.9,USc/kg
+2026-07-12,Arabica Drugar,Arabica Auction,321.9,USc/kg
+2026-07-12,Arabica Drugar,Arabica Auction,321.9,USc/kg
+2026-07-12,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-07-12,Farmgate Kiboko,Farmgate,5000.0,UGX/kg
+2026-07-12,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-07-12,Farmgate FAQ,Farmgate,11000.0,UGX/kg
+2026-07-12,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-12,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-13,Robusta Screen 18,Robusta Auction,191.07,USc/kg
+2026-07-13,Robusta Screen 18,Robusta Auction,191.07,USc/kg
+2026-07-13,Robusta Screen 15,Robusta Auction,186.07,USc/kg
+2026-07-13,Robusta Screen 15,Robusta Auction,186.07,USc/kg
+2026-07-13,Robusta Screen 12,Robusta Auction,183.07,USc/kg
+2026-07-13,Robusta Screen 12,Robusta Auction,183.07,USc/kg
+2026-07-13,Arabica Bugisu AA,Arabica Auction,329.25,USc/kg
+2026-07-13,Arabica Bugisu AA,Arabica Auction,329.25,USc/kg
+2026-07-13,Arabica Bugisu A,Arabica Auction,328.25,USc/kg
+2026-07-13,Arabica Bugisu A,Arabica Auction,328.25,USc/kg
+2026-07-13,Arabica Bugisu PB,Arabica Auction,328.25,USc/kg
+2026-07-13,Arabica Bugisu PB,Arabica Auction,328.25,USc/kg
+2026-07-13,Arabica Bugisu B,Arabica Auction,326.25,USc/kg
+2026-07-13,Arabica Bugisu B,Arabica Auction,326.25,USc/kg
+2026-07-13,Arabica Wugar,Arabica Auction,327.25,USc/kg
+2026-07-13,Arabica Wugar,Arabica Auction,327.25,USc/kg
+2026-07-13,Arabica Drugar,Arabica Auction,306.25,USc/kg
+2026-07-13,Arabica Drugar,Arabica Auction,306.25,USc/kg
+2026-07-13,Farmgate Kiboko,Farmgate,5500.0,UGX/kg
+2026-07-13,Farmgate Kiboko,Farmgate,5500.0,UGX/kg
+2026-07-13,Farmgate FAQ,Farmgate,12000.0,UGX/kg
+2026-07-13,Farmgate FAQ,Farmgate,12000.0,UGX/kg
+2026-07-13,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-13,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-14,Robusta Screen 18,Robusta Auction,191.07,USc/kg
+2026-07-14,Robusta Screen 18,Robusta Auction,191.07,USc/kg
+2026-07-14,Robusta Screen 15,Robusta Auction,186.07,USc/kg
+2026-07-14,Robusta Screen 15,Robusta Auction,186.07,USc/kg
+2026-07-14,Robusta Screen 12,Robusta Auction,183.07,USc/kg
+2026-07-14,Robusta Screen 12,Robusta Auction,183.07,USc/kg
+2026-07-14,Arabica Bugisu AA,Arabica Auction,329.25,USc/kg
+2026-07-14,Arabica Bugisu AA,Arabica Auction,329.25,USc/kg
+2026-07-14,Arabica Bugisu A,Arabica Auction,328.25,USc/kg
+2026-07-14,Arabica Bugisu A,Arabica Auction,328.25,USc/kg
+2026-07-14,Arabica Bugisu PB,Arabica Auction,328.25,USc/kg
+2026-07-14,Arabica Bugisu PB,Arabica Auction,328.25,USc/kg
+2026-07-14,Arabica Bugisu B,Arabica Auction,326.25,USc/kg
+2026-07-14,Arabica Bugisu B,Arabica Auction,326.25,USc/kg
+2026-07-14,Arabica Wugar,Arabica Auction,327.25,USc/kg
+2026-07-14,Arabica Wugar,Arabica Auction,327.25,USc/kg
+2026-07-14,Arabica Drugar,Arabica Auction,306.25,USc/kg
+2026-07-14,Arabica Drugar,Arabica Auction,306.25,USc/kg
+2026-07-14,Farmgate Kiboko,Farmgate,5500.0,UGX/kg
+2026-07-14,Farmgate Kiboko,Farmgate,5500.0,UGX/kg
+2026-07-14,Farmgate FAQ,Farmgate,12000.0,UGX/kg
+2026-07-14,Farmgate FAQ,Farmgate,12000.0,UGX/kg
+2026-07-14,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
+2026-07-14,Farmgate Arabica Parchment,Farmgate,15500.0,UGX/kg
